@@ -1,0 +1,21 @@
+body {
+  font-family: Arial;
+  padding: 20px;
+  background: #f4f4f4;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.card {
+  background: white;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 10px;
+}
