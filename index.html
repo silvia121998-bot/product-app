@@ -1,27 +1,36 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Gestión de Productos</title>
-  <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gestor de productos</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <h1>Gestión de Productos</h1>
+<h1>Gestor de productos</h1>
+<p class="subtitulo">CRUD con JavaScript</p>
 
-  <form id="productForm">
-    <input type="url" id="image" placeholder="Imagen URL" required>
-    <input type="text" id="title" placeholder="Título" required>
-    <textarea id="description" placeholder="Descripción" required></textarea>
-    <input type="number" id="price" placeholder="Precio" required>
-    <input type="text" id="coupon" placeholder="Cupón">
+<div class="container">
 
-    <button type="submit">Guardar</button>
-  </form>
+<div class="card">
+<h2>Agregar o editar producto</h2>
 
-  <div id="productContainer"></div>
+<input type="text" id="imagen" placeholder="URL Imagen">
+<input type="text" id="titulo" placeholder="Nombre producto">
+<textarea id="descripcion" placeholder="Descripción"></textarea>
+<input type="number" id="precio" placeholder="Valor">
 
-  <script src="app.js"></script>
+<button onclick="guardarProducto()">Guardar</button>
+</div>
+
+<div class="card">
+<h2>Productos</h2>
+<div id="lista"></div>
+</div>
+
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
